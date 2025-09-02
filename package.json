@@ -1,0 +1,19 @@
+{
+  "name": "bountiful-ductless-pros",
+  "version": "1.0.0",
+  "description": "Local service website for ductless mini splits and water heaters in Bountiful, UT.",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "npx serve src"
+  },
+  "keywords": [
+    "ductless mini splits",
+    "water heater",
+    "bountiful ut",
+    "emergency service",
+    "local hvac"
+  ],
+  "author": "Bountiful Ductless Mini Split & Water Heater Pros",
+  "license": "MIT",
+  "dependencies": {}
+}
